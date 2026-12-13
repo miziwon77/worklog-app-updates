@@ -1,12 +1,21 @@
 {
- "versionCode": 18,
- "versionName": "1.0.0.16",
+ "versionCode": 19,
+ "versionName": "1.0.0.17",
  "date": "2026-12-13",
  "notes": [
-  "보고 양식·카드 항목·선택지·색상을 다시 설치 없이 바로 바꿀 수 있게 (설정 받기만 함)"
+  "오늘 업무·조회·매출현황을 좌우로 밀어서 이동",
+  "조회: 날짜 선택(달력) 추가, 분류 버튼·엑셀 내보내기 숨김, 검색창 안내를 '검색'으로",
+  "날짜를 누르면 달력으로 고르기"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.16.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.17.apk",
  "history": [
+  {
+   "versionName": "1.0.0.16",
+   "date": "2026-12-13",
+   "notes": [
+    "보고 양식·카드 항목·선택지·색상을 다시 설치 없이 바로 바꿀 수 있게 (설정 받기만 함)"
+   ]
+  },
   {
    "versionName": "1.0.0.15",
    "date": "2026-12-13",
