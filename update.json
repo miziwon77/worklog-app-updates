@@ -1,15 +1,22 @@
 {
- "versionCode": 3,
- "versionName": "1.0.0.1",
+ "versionCode": 4,
+ "versionName": "1.0.0.2",
  "date": "2026-12-13",
  "notes": [
-  "같은 캡처가 2번씩 등록되던 문제 수정",
-  "자동 가져오기는 설치 이후 새로 찍은 캡처만",
-  "서비스번호·유형·일정이 같은 건은 중복으로 보고 건너뜀",
-  "이미 두 번 들어간 기록을 한 번 자동 정리"
+  "업데이트를 올리자마자 바로 확인되도록 변경 (GitHub API 사용)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.1.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.2.apk",
  "history": [
+  {
+   "versionName": "1.0.0.1",
+   "date": "2026-12-13",
+   "notes": [
+    "같은 캡처가 2번씩 등록되던 문제 수정",
+    "자동 가져오기는 설치 이후 새로 찍은 캡처만",
+    "서비스번호·유형·일정이 같은 건은 중복으로 보고 건너뜀",
+    "이미 두 번 들어간 기록을 한 번 자동 정리"
+   ]
+  },
   {
    "versionName": "1.0.0.0",
    "date": "2026-12-13",
