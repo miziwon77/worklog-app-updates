@@ -1,15 +1,22 @@
 {
- "versionCode": 16,
- "versionName": "1.0.0.14",
+ "versionCode": 17,
+ "versionName": "1.0.0.15",
  "date": "2026-12-13",
  "notes": [
-  "매출현황 표: 칸 너비가 글자에 맞춰 늘어나 잘리지 않음",
-  "조회 분류를 전체·신규·전입·설변·철거·A/S 한 줄로",
-  "일일 보고: 복사·공유 버튼을 아래로, 공유는 파란색, 종료 버튼 제거",
-  "상세 정보: 전화번호를 누르면 전화 앱, 주소로 길안내"
+  "일일 보고 화면 위의 임시 양식 안내 문구 삭제"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.14.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.15.apk",
  "history": [
+  {
+   "versionName": "1.0.0.14",
+   "date": "2026-12-13",
+   "notes": [
+    "매출현황 표: 칸 너비가 글자에 맞춰 늘어나 잘리지 않음",
+    "조회 분류를 전체·신규·전입·설변·철거·A/S 한 줄로",
+    "일일 보고: 복사·공유 버튼을 아래로, 공유는 파란색, 종료 버튼 제거",
+    "상세 정보: 전화번호를 누르면 전화 앱, 주소로 길안내"
+   ]
+  },
   {
    "versionName": "1.0.0.13",
    "date": "2026-12-13",
