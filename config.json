@@ -1,5 +1,5 @@
 {
- "configVersion": 4,
+ "configVersion": 5,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -104,7 +104,7 @@
   "padInner": 8,
   "teamRight": true,
   "shareTopBlankLines": 3,
-  "sharePadding": 0.5
+  "sharePadding": 0.3
  },
  "textFix": {
   "hidePostal": true,
@@ -138,7 +138,16 @@
    "리",
    "가"
   ],
-  "replace": [],
+  "replace": [
+   {
+    "find": "(?<=[가-힣])(?=[가-힣])",
+    "to": "​",
+    "keys": [
+     "주소"
+    ],
+    "_설명": "주소는 글자 사이에서도 줄을 넘길 수 있게 (오른쪽 빈칸 줄이기)"
+   }
+  ],
   "phoneLookalikes": "OolI|SBZ",
   "ocrDigitLookalikes": {
    "O": "0",
