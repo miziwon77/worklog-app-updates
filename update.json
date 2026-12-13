@@ -1,13 +1,23 @@
 {
- "versionCode": 13,
- "versionName": "1.0.0.11",
+ "versionCode": 14,
+ "versionName": "1.0.0.12",
  "date": "2026-12-13",
  "notes": [
-  "상세 정보: 필요한 항목만 보이게 정리",
-  "매출현황: 상세 내역을 지역별 매출 위로, 처음 열면 일간"
+  "캡처 사진을 작게 줄여 저장 (용량 약 5분의 1)",
+  "공사비를 잘못 읽어 매출 금액이 커지던 문제 수정",
+  "매출 표의 줄을 누르면 그 날짜 목록으로 이동",
+  "일일 보고 버튼을 파란색으로"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.11.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.12.apk",
  "history": [
+  {
+   "versionName": "1.0.0.11",
+   "date": "2026-12-13",
+   "notes": [
+    "상세 정보: 필요한 항목만 보이게 정리",
+    "매출현황: 상세 내역을 지역별 매출 위로, 처음 열면 일간"
+   ]
+  },
   {
    "versionName": "1.0.0.10",
    "date": "2026-12-13",
