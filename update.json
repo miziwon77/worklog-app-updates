@@ -1,12 +1,19 @@
 {
- "versionCode": 29,
- "versionName": "1.0.0.27",
+ "versionCode": 30,
+ "versionName": "1.0.0.28",
  "date": "2026-12-14",
  "notes": [
-  "설치 없이 바꿀 수 있는 범위 확대 (화면 글자, 항목 이름, 보고서 크기·여백, 주소 정리 규칙, 기능 켜고 끄기 등)"
+  "주소에 상호 이름이 같이 있으면 빼고 표시"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.27.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.28.apk",
  "history": [
+  {
+   "versionName": "1.0.0.27",
+   "date": "2026-12-14",
+   "notes": [
+    "설치 없이 바꿀 수 있는 범위 확대 (화면 글자, 항목 이름, 보고서 크기·여백, 주소 정리 규칙, 기능 켜고 끄기 등)"
+   ]
+  },
   {
    "versionName": "1.0.0.26",
    "date": "2026-12-14",
