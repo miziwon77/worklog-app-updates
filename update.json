@@ -1,16 +1,24 @@
 {
- "versionCode": 12,
- "versionName": "1.0.0.10",
+ "versionCode": 13,
+ "versionName": "1.0.0.11",
  "date": "2026-12-13",
  "notes": [
-  "일일 보고: 건마다 한 줄 띄우기",
-  "메인 화면 간격 줄임 (상단 바, 날짜 줄, 하단 메뉴 낮춤)",
-  "불러오기·캡처 등록·일일 보고 버튼을 화면 아래로 이동",
-  "편집: 전체 선택·삭제를 아래로, 뒤로가기로 편집 끝내기",
-  "상세 화면은 읽어온 항목만 보기"
+  "상세 정보: 필요한 항목만 보이게 정리",
+  "매출현황: 상세 내역을 지역별 매출 위로, 처음 열면 일간"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.10.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.11.apk",
  "history": [
+  {
+   "versionName": "1.0.0.10",
+   "date": "2026-12-13",
+   "notes": [
+    "일일 보고: 건마다 한 줄 띄우기",
+    "메인 화면 간격 줄임 (상단 바, 날짜 줄, 하단 메뉴 낮춤)",
+    "불러오기·캡처 등록·일일 보고 버튼을 화면 아래로 이동",
+    "편집: 전체 선택·삭제를 아래로, 뒤로가기로 편집 끝내기",
+    "상세 화면은 읽어온 항목만 보기"
+   ]
+  },
   {
    "versionName": "1.0.0.9",
    "date": "2026-12-13",
