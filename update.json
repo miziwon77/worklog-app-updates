@@ -1,16 +1,27 @@
 {
- "versionCode": 9,
- "versionName": "1.0.0.7",
+ "versionCode": 10,
+ "versionName": "1.0.0.8",
  "date": "2026-12-13",
  "notes": [
-  "불러오기 버튼 추가: 누르면 그날 찍은 OSS 캡처를 가져와요 (자동 불러오기는 멈춤)",
-  "목록에서 ✕로 바로 삭제, ▲▼로 같은 그룹 안 순서 바꾸기",
-  "카드에 공사비, 연락처(MAIN ID), 주소만 표시",
-  "색상을 기존 테마(검정·주황)로 변경",
-  "그룹 제목에 건수 표시, 맨 위 총 건수 줄 삭제"
+  "그룹 제목에 유형별 건수 표시 (0건은 안 보임)",
+  "A/S지령 표기를 AS지령으로 변경",
+  "일일 보고에 목록과 같은 내용(공사비, 연락처, 주소, 카메라, 어플) 표시",
+  "신규·전입·설변 카드에 카메라·어플 선택 버튼 추가 (필수)",
+  "필수 선택이 빠지면 일일 보고 때 빠진 목록을 알려줌"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.7.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.8.apk",
  "history": [
+  {
+   "versionName": "1.0.0.7",
+   "date": "2026-12-13",
+   "notes": [
+    "불러오기 버튼 추가: 누르면 그날 찍은 OSS 캡처를 가져와요 (자동 불러오기는 멈춤)",
+    "목록에서 ✕로 바로 삭제, ▲▼로 같은 그룹 안 순서 바꾸기",
+    "카드에 공사비, 연락처(MAIN ID), 주소만 표시",
+    "색상을 기존 테마(검정·주황)로 변경",
+    "그룹 제목에 건수 표시, 맨 위 총 건수 줄 삭제"
+   ]
+  },
   {
    "versionName": "1.0.0.5",
    "date": "2026-12-13",
