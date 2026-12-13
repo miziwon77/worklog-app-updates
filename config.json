@@ -1,0 +1,33 @@
+{
+ "configVersion": 1,
+ "notice": "",
+ "colors": {
+  "header": "#000000",
+  "onHeader": "#FFFFFF",
+  "accent": "#EE7A1D",
+  "title": "#6B3A1E",
+  "background": "#F4F5F7",
+  "dateBar": "#D9D6D0",
+  "pill": "#FBE3CF",
+  "group1": "#2E7D32",
+  "group2": "#1565C0",
+  "warn": "#C62828"
+ },
+ "cardFields1": ["공사비", "연락처", "주소"],
+ "cardFields2": ["공사비", "연락처", "주소"],
+ "detailKeys": ["상호명", "상호", "고객명", "서비스번호", "계약번호", "발주공사비", "MainID(앱연락처)", "긴급연락처", "긴급1", "설치주소1", "설치주소2", "고객위치", "영업자이름", "영업자연락처"],
+ "report": {
+  "title": "[{date} 업무 보고]",
+  "section": "■ {counts}",
+  "item": "{no}. [{type}] {shop}",
+  "line": "   - {label}: {value}",
+  "blankLineBetween": true,
+  "fields1": ["공사비", "카메라", "어플"],
+  "fields2": ["공사비", "주소"]
+ },
+ "camera": { "kinds": ["돔", "블릿"], "max": 20 },
+ "appChoices": [
+  { "name": "사장이지" },
+  { "name": "기가아이즈", "reasons": ["대표자부재(관계자 기가아이즈설치)", "기존어플사용고객"], "etc": true }
+ ]
+}
