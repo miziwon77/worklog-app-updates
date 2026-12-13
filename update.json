@@ -1,12 +1,19 @@
 {
- "versionCode": 31,
- "versionName": "1.0.0.29",
+ "versionCode": 32,
+ "versionName": "1.0.0.30",
  "date": "2026-12-14",
  "notes": [
-  "보고서 항목 이름(어플·주소) 폭을 공사비·카메라와 정확히 맞춤 (앱 화면·공유 이미지)"
+  "공유 이미지 아래에 여백 5줄 (설정으로 바꿀 수 있음)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.29.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.30.apk",
  "history": [
+  {
+   "versionName": "1.0.0.29",
+   "date": "2026-12-14",
+   "notes": [
+    "보고서 항목 이름(어플·주소) 폭을 공사비·카메라와 정확히 맞춤 (앱 화면·공유 이미지)"
+   ]
+  },
   {
    "versionName": "1.0.0.28",
    "date": "2026-12-14",
