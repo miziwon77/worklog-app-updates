@@ -1,0 +1,14 @@
+{
+ "versionCode": 2,
+ "versionName": "1.0.0.0",
+ "date": "2026-12-13",
+ "notes": [
+  "자동 업데이트 기능 추가 (제목 3번 터치 → 프로그램 정보)",
+  "처음 설치 후 켜면 업데이트부터 확인",
+  "매출현황: 일간·월간·년간 표, 엑셀 내보내기",
+  "문제 캡처 걸러내기, 앱 열 때 OSS 캡처 자동 가져오기",
+  "개인정보 보호 강화: 백업 끄기, 사용통계 전송 차단"
+ ],
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.0.apk",
+ "history": []
+}
