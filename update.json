@@ -1,13 +1,22 @@
 {
- "versionCode": 6,
- "versionName": "1.0.0.4",
+ "versionCode": 7,
+ "versionName": "1.0.0.5",
  "date": "2026-12-13",
  "notes": [
-  "앱 이름을 로고와 같은 영문 'HANNUN'으로 변경",
-  "로고 글자 간격을 줄여 더 단정하게"
+  "A/S·해지 화면의 제목을 못 읽어도 화면 종류를 알아내도록 보강",
+  "유형(A/S지령 등) 인식 보강, 잘못 걸러지는 경우 줄임",
+  "예전 버전에서 올라올 때 저장소 구조 자동 보정"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.4.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.5.apk",
  "history": [
+  {
+   "versionName": "1.0.0.4",
+   "date": "2026-12-13",
+   "notes": [
+    "앱 이름을 로고와 같은 영문 'HANNUN'으로 변경",
+    "로고 글자 간격을 줄여 더 단정하게"
+   ]
+  },
   {
    "versionName": "1.0.0.3",
    "date": "2026-12-13",
