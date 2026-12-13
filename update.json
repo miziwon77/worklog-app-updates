@@ -1,12 +1,19 @@
 {
- "versionCode": 28,
- "versionName": "1.0.0.26",
+ "versionCode": 29,
+ "versionName": "1.0.0.27",
  "date": "2026-12-14",
  "notes": [
-  "주소에서 우편번호를 빼고 표시 (목록·상세·보고서·공유 이미지)"
+  "설치 없이 바꿀 수 있는 범위 확대 (화면 글자, 항목 이름, 보고서 크기·여백, 주소 정리 규칙, 기능 켜고 끄기 등)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.26.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.27.apk",
  "history": [
+  {
+   "versionName": "1.0.0.26",
+   "date": "2026-12-14",
+   "notes": [
+    "주소에서 우편번호를 빼고 표시 (목록·상세·보고서·공유 이미지)"
+   ]
+  },
   {
    "versionName": "1.0.0.25",
    "date": "2026-12-14",
