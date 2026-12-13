@@ -1,5 +1,5 @@
 {
- "configVersion": 8,
+ "configVersion": 9,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -87,10 +87,7 @@
  "weekdays": "월화수목금토일",
  "fontScale": 1.0,
  "texts": {},
- "labels": {
-  "어플": "어　플",
-  "주소": "주　소"
- },
+ "labels": {},
  "features": {
   "exitButton": true,
   "doubleBackExit": true,
