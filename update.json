@@ -1,15 +1,24 @@
 {
- "versionCode": 26,
- "versionName": "1.0.0.24",
+ "versionCode": 27,
+ "versionName": "1.0.0.25",
  "date": "2026-12-14",
  "notes": [
-  "매출현황 수수료·부가세 설명과 설정 버튼 정리",
-  "설정은 프로그램 정보 창으로 이동, 팀명 추가",
-  "보고서 날짜 옆에 팀명 표시",
-  "보고서 좌우 여백 줄이고 글씨 키움, 공유 이미지 글씨체를 앱과 같게"
+  "공유 이미지 줄바꿈을 앱 화면과 똑같이",
+  "공유 이미지 위 3줄 비움",
+  "팀명을 날짜 줄 오른쪽 끝에 표시"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.24.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.25.apk",
  "history": [
+  {
+   "versionName": "1.0.0.24",
+   "date": "2026-12-14",
+   "notes": [
+    "매출현황 수수료·부가세 설명과 설정 버튼 정리",
+    "설정은 프로그램 정보 창으로 이동, 팀명 추가",
+    "보고서 날짜 옆에 팀명 표시",
+    "보고서 좌우 여백 줄이고 글씨 키움, 공유 이미지 글씨체를 앱과 같게"
+   ]
+  },
   {
    "versionName": "1.0.0.23",
    "date": "2026-12-14",
