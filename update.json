@@ -1,14 +1,22 @@
 {
- "versionCode": 19,
- "versionName": "1.0.0.17",
- "date": "2026-12-13",
+ "versionCode": 20,
+ "versionName": "1.0.0.18",
+ "date": "2026-12-14",
  "notes": [
-  "오늘 업무·조회·매출현황을 좌우로 밀어서 이동",
-  "조회: 날짜 선택(달력) 추가, 분류 버튼·엑셀 내보내기 숨김, 검색창 안내를 '검색'으로",
-  "날짜를 누르면 달력으로 고르기"
+  "상세 정보의 발주공사비를 매출과 같은 금액으로 표시 ('원'을 잘못 읽은 경우 정리)",
+  "새로 불러오는 캡처는 저장할 때 금액 정리"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.17.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.18.apk",
  "history": [
+  {
+   "versionName": "1.0.0.17",
+   "date": "2026-12-13",
+   "notes": [
+    "오늘 업무·조회·매출현황을 좌우로 밀어서 이동",
+    "조회: 날짜 선택(달력) 추가, 분류 버튼·엑셀 내보내기 숨김, 검색창 안내를 '검색'으로",
+    "날짜를 누르면 달력으로 고르기"
+   ]
+  },
   {
    "versionName": "1.0.0.16",
    "date": "2026-12-13",
