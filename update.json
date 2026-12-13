@@ -1,12 +1,20 @@
 {
- "versionCode": 23,
- "versionName": "1.0.0.21",
+ "versionCode": 24,
+ "versionName": "1.0.0.22",
  "date": "2026-12-14",
  "notes": [
-  "일일 보고 맨 위 줄을 날짜와 요일로 표시 (업무 보고 글자 삭제)"
+  "조회 검색창 디자인 변경",
+  "뒤로가기 두 번 누르면 앱 종료"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.21.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.22.apk",
  "history": [
+  {
+   "versionName": "1.0.0.21",
+   "date": "2026-12-14",
+   "notes": [
+    "일일 보고 맨 위 줄을 날짜와 요일로 표시 (업무 보고 글자 삭제)"
+   ]
+  },
   {
    "versionName": "1.0.0.20",
    "date": "2026-12-14",
