@@ -1,5 +1,5 @@
 {
- "configVersion": 5,
+ "configVersion": 6,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -95,7 +95,8 @@
   "navButton": true,
   "orderButtons": true,
   "swipeTabs": true,
-  "shareAsImage": true
+  "shareAsImage": true,
+  "hideShopInAddress": true
  },
  "reportView": {
   "fontSize": 16,
