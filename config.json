@@ -1,5 +1,5 @@
 {
- "configVersion": 2,
+ "configVersion": 3,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -18,7 +18,7 @@
  "detailKeys": ["상호명", "상호", "고객명", "서비스번호", "계약번호", "발주공사비", "MainID(앱연락처)", "긴급연락처", "긴급1", "설치주소1", "설치주소2", "고객위치", "영업자이름", "영업자연락처"],
  "report": {
   "title": "{mdw}",
-  "section": "■ {counts}",
+  "section": "",
   "item": "{no}. [{type}] {shop}",
   "line": "   - {label}: {value}",
   "blankLineBetween": true,
