@@ -1,12 +1,19 @@
 {
- "versionCode": 17,
- "versionName": "1.0.0.15",
+ "versionCode": 18,
+ "versionName": "1.0.0.16",
  "date": "2026-12-13",
  "notes": [
-  "일일 보고 화면 위의 임시 양식 안내 문구 삭제"
+  "보고 양식·카드 항목·선택지·색상을 다시 설치 없이 바로 바꿀 수 있게 (설정 받기만 함)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.15.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.16.apk",
  "history": [
+  {
+   "versionName": "1.0.0.15",
+   "date": "2026-12-13",
+   "notes": [
+    "일일 보고 화면 위의 임시 양식 안내 문구 삭제"
+   ]
+  },
   {
    "versionName": "1.0.0.14",
    "date": "2026-12-13",
