@@ -1,12 +1,21 @@
 {
- "versionCode": 4,
- "versionName": "1.0.0.2",
+ "versionCode": 5,
+ "versionName": "1.0.0.3",
  "date": "2026-12-13",
  "notes": [
-  "업데이트를 올리자마자 바로 확인되도록 변경 (GitHub API 사용)"
+  "앱 이름을 '한눈'으로, 아이콘을 한눈 로고로 변경",
+  "화면을 한눈2.0 테마(하늘회색·파란색)로 변경",
+  "상단과 프로그램 정보창에 HANNUN 로고 표시"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.2.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.3.apk",
  "history": [
+  {
+   "versionName": "1.0.0.2",
+   "date": "2026-12-13",
+   "notes": [
+    "업데이트를 올리자마자 바로 확인되도록 변경 (GitHub API 사용)"
+   ]
+  },
   {
    "versionName": "1.0.0.1",
    "date": "2026-12-13",
