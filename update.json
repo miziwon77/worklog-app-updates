@@ -1,13 +1,20 @@
 {
- "versionCode": 20,
- "versionName": "1.0.0.18",
+ "versionCode": 21,
+ "versionName": "1.0.0.19",
  "date": "2026-12-14",
  "notes": [
-  "상세 정보의 발주공사비를 매출과 같은 금액으로 표시 ('원'을 잘못 읽은 경우 정리)",
-  "새로 불러오는 캡처는 저장할 때 금액 정리"
+  "캡처 사진 화질 향상 (가로 1080, 품질 85) - 새로 불러오는 캡처부터 적용"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.18.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.19.apk",
  "history": [
+  {
+   "versionName": "1.0.0.18",
+   "date": "2026-12-14",
+   "notes": [
+    "상세 정보의 발주공사비를 매출과 같은 금액으로 표시 ('원'을 잘못 읽은 경우 정리)",
+    "새로 불러오는 캡처는 저장할 때 금액 정리"
+   ]
+  },
   {
    "versionName": "1.0.0.17",
    "date": "2026-12-13",
