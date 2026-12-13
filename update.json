@@ -1,15 +1,23 @@
 {
- "versionCode": 14,
- "versionName": "1.0.0.12",
+ "versionCode": 15,
+ "versionName": "1.0.0.13",
  "date": "2026-12-13",
  "notes": [
-  "캡처 사진을 작게 줄여 저장 (용량 약 5분의 1)",
-  "공사비를 잘못 읽어 매출 금액이 커지던 문제 수정",
-  "매출 표의 줄을 누르면 그 날짜 목록으로 이동",
-  "일일 보고 버튼을 파란색으로"
+  "오른쪽 위 종료 버튼 추가 (오늘 업무·조회·매출현황·일일 보고)",
+  "메인 화면에서는 뒤로가기로 앱이 닫히지 않음"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.12.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.0.13.apk",
  "history": [
+  {
+   "versionName": "1.0.0.12",
+   "date": "2026-12-13",
+   "notes": [
+    "캡처 사진을 작게 줄여 저장 (용량 약 5분의 1)",
+    "공사비를 잘못 읽어 매출 금액이 커지던 문제 수정",
+    "매출 표의 줄을 누르면 그 날짜 목록으로 이동",
+    "일일 보고 버튼을 파란색으로"
+   ]
+  },
   {
    "versionName": "1.0.0.11",
    "date": "2026-12-13",
