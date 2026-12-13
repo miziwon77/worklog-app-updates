@@ -1,5 +1,5 @@
 {
- "configVersion": 9,
+ "configVersion": 10,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -105,7 +105,8 @@
   "padInner": 8,
   "teamRight": true,
   "shareTopBlankLines": 5,
-  "sharePadding": 0.3
+  "sharePadding": 0.3,
+  "shareBottomBlankLines": 5
  },
  "textFix": {
   "hidePostal": true,
