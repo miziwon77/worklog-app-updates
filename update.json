@@ -1,13 +1,21 @@
 {
- "versionCode": 39,
- "versionName": "1.0.3.7",
- "date": "2026-12-14",
+ "versionCode": 40,
+ "versionName": "1.0.3.8",
+ "date": "2026-12-15",
  "notes": [
-  "부가세 0%면 미포함 표시, 공급가·부가세 칸 숨김",
-  "상세 내역에 수수료 칸 추가, 안내 문구 삭제"
+  "상세 내역: 강남구·서초구 발주공사비, 합계=발주공사비−수수료, 화면 폭 맞춤",
+  "상세 정보에 메모칸, 엑셀에 메모"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.7.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.8.apk",
  "history": [
+  {
+   "versionName": "1.0.3.7",
+   "date": "2026-12-14",
+   "notes": [
+    "부가세 0%면 미포함 표시, 공급가·부가세 칸 숨김",
+    "상세 내역에 수수료 칸 추가, 안내 문구 삭제"
+   ]
+  },
   {
    "versionName": "1.0.3.6",
    "date": "2026-12-14",
