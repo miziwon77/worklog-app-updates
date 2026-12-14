@@ -1,12 +1,20 @@
 {
- "versionCode": 38,
- "versionName": "1.0.3.6",
+ "versionCode": 39,
+ "versionName": "1.0.3.7",
  "date": "2026-12-14",
  "notes": [
-  "보고 칸·버튼 전체 폭으로 되돌림, 글이 칸을 꽉 채우게 줄바꿈"
+  "부가세 0%면 미포함 표시, 공급가·부가세 칸 숨김",
+  "상세 내역에 수수료 칸 추가, 안내 문구 삭제"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.6.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.7.apk",
  "history": [
+  {
+   "versionName": "1.0.3.6",
+   "date": "2026-12-14",
+   "notes": [
+    "보고 칸·버튼 전체 폭으로 되돌림, 글이 칸을 꽉 채우게 줄바꿈"
+   ]
+  },
   {
    "versionName": "1.0.3.5",
    "date": "2026-12-14",
