@@ -105,7 +105,7 @@
   "padInner": 8,
   "teamRight": true,
   "shareTopBlankLines": 5,
-  "sharePadding": 0.3,
+  "sharePadding": 0.6,
   "shareBottomBlankLines": 5
  },
  "textFix": {
