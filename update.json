@@ -1,12 +1,19 @@
 {
- "versionCode": 37,
- "versionName": "1.0.3.5",
+ "versionCode": 38,
+ "versionName": "1.0.3.6",
  "date": "2026-12-14",
  "notes": [
-  "보고 칸과 복사·공유 버튼을 글 폭에 맞춤"
+  "보고 칸·버튼 전체 폭으로 되돌림, 글이 칸을 꽉 채우게 줄바꿈"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.5.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.6.apk",
  "history": [
+  {
+   "versionName": "1.0.3.5",
+   "date": "2026-12-14",
+   "notes": [
+    "보고 칸과 복사·공유 버튼을 글 폭에 맞춤"
+   ]
+  },
   {
    "versionName": "1.0.3.4",
    "date": "2026-12-14",
