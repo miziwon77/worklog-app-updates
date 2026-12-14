@@ -1,14 +1,22 @@
 {
- "versionCode": 35,
- "versionName": "1.0.3.3",
+ "versionCode": 36,
+ "versionName": "1.0.3.4",
  "date": "2026-12-14",
  "notes": [
-  "불러오기 때 걸러진 캡처를 지우고 다시 판단",
-  "OSS 화면이 아닌 사진은 저장하지 않음",
-  "걸러진 캡처 전체 삭제 버튼"
+  "걸러진 캡처는 당일에만 보이고 지난 것은 자동 삭제",
+  "팀명을 본문 오른쪽 끝에 맞춤, 공유 이미지 오른쪽 여백 줄임"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.3.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.3.4.apk",
  "history": [
+  {
+   "versionName": "1.0.3.3",
+   "date": "2026-12-14",
+   "notes": [
+    "불러오기 때 걸러진 캡처를 지우고 다시 판단",
+    "OSS 화면이 아닌 사진은 저장하지 않음",
+    "걸러진 캡처 전체 삭제 버튼"
+   ]
+  },
   {
    "versionName": "1.0.3.2",
    "date": "2026-12-14",
