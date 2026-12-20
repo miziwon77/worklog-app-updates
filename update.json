@@ -1,12 +1,22 @@
 {
- "versionCode": 43,
- "versionName": "1.0.4.1",
- "date": "2026-12-18",
+ "versionCode": 44,
+ "versionName": "1.0.4.2",
+ "date": "2026-12-20",
  "notes": [
-  "조회 검색: 전체 기간에서 찾기, 번호 일부·하이픈 없이도 찾기"
+  "일일보고 카드형(화면·공유 이미지)",
+  "수수료 공사·철거 분리",
+  "상세 내역 발주공사비 한 칸",
+  "유형 이름 철거·A/S"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.1.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.2.apk",
  "history": [
+  {
+   "versionName": "1.0.4.1",
+   "date": "2026-12-18",
+   "notes": [
+    "조회 검색: 전체 기간에서 찾기, 번호 일부·하이픈 없이도 찾기"
+   ]
+  },
   {
    "versionName": "1.0.4.0",
    "date": "2026-12-15",
