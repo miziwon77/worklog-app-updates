@@ -1,15 +1,22 @@
 {
- "versionCode": 44,
- "versionName": "1.0.4.2",
+ "versionCode": 45,
+ "versionName": "1.0.4.3",
  "date": "2026-12-20",
  "notes": [
-  "일일보고 카드형(화면·공유 이미지)",
-  "수수료 공사·철거 분리",
-  "상세 내역 발주공사비 한 칸",
-  "유형 이름 철거·A/S"
+  "카드형 보고: 줄 간격 넓힘, 항목 이름 폭 맞춤, 공유 이미지 높이 맞춤"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.2.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.3.apk",
  "history": [
+  {
+   "versionName": "1.0.4.2",
+   "date": "2026-12-20",
+   "notes": [
+    "일일보고 카드형(화면·공유 이미지)",
+    "수수료 공사·철거 분리",
+    "상세 내역 발주공사비 한 칸",
+    "유형 이름 철거·A/S"
+   ]
+  },
   {
    "versionName": "1.0.4.1",
    "date": "2026-12-18",
