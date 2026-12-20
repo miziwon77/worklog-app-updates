@@ -1,12 +1,20 @@
 {
- "versionCode": 46,
- "versionName": "1.0.4.4",
+ "versionCode": 47,
+ "versionName": "1.0.4.5",
  "date": "2026-12-20",
  "notes": [
-  "카드형 보고 묶음 제목 설치 → 공사"
+  "앱 잠금: 휴대폰 지문이나 PIN·패턴으로 앱 열기 (프로그램 정보에서 켜기)",
+  "마지막에 연 방법(지문/PIN)을 기억해서 바로 띄워요"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.4.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.5.apk",
  "history": [
+  {
+   "versionName": "1.0.4.4",
+   "date": "2026-12-20",
+   "notes": [
+    "카드형 보고 묶음 제목 설치 → 공사"
+   ]
+  },
   {
    "versionName": "1.0.4.3",
    "date": "2026-12-20",
