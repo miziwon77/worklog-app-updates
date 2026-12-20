@@ -1,12 +1,22 @@
 {
- "versionCode": 49,
- "versionName": "1.0.4.7",
+ "versionCode": 50,
+ "versionName": "1.0.4.8",
  "date": "2026-12-20",
  "notes": [
-  "앱 잠금: 지난번에 패턴·PIN으로 열었으면 패턴·PIN 화면이 바로 나와요"
+  "앱 잠금: 휴대폰 기본 잠금 화면으로 열기",
+  "로고 다듬기, 조회·매출현황에도 로고",
+  "날짜 줄 새 디자인, 달력에 공사(초록)·철거/A/S(주황) 점",
+  "조회 검색창 맨 아래로"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.7.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.8.apk",
  "history": [
+  {
+   "versionName": "1.0.4.7",
+   "date": "2026-12-20",
+   "notes": [
+    "앱 잠금: 지난번에 패턴·PIN으로 열었으면 패턴·PIN 화면이 바로 나와요"
+   ]
+  },
   {
    "versionName": "1.0.4.6",
    "date": "2026-12-20",
