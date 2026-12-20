@@ -1,13 +1,20 @@
 {
- "versionCode": 54,
- "versionName": "1.0.5.2",
+ "versionCode": 55,
+ "versionName": "1.0.5.3",
  "date": "2026-12-20",
  "notes": [
-  "조회 검색창: 날짜 줄과 같은 흰 카드",
-  "일일 보고 머리: 주황 상자 · 큰 흰 날짜 · 팀명 흰 알약 (화면·공유 이미지)"
+  "일일 보고 머리: 흰 카드 · 왼쪽 주황 띠 · 큰 갈색 날짜 · 팀명 주황 알약 (화면·공유 이미지)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.5.2.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.5.3.apk",
  "history": [
+  {
+   "versionName": "1.0.5.2",
+   "date": "2026-12-20",
+   "notes": [
+    "조회 검색창: 날짜 줄과 같은 흰 카드",
+    "일일 보고 머리: 주황 상자 · 큰 흰 날짜 · 팀명 흰 알약 (화면·공유 이미지)"
+   ]
+  },
   {
    "versionName": "1.0.5.1",
    "date": "2026-12-20",
