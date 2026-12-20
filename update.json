@@ -1,12 +1,19 @@
 {
- "versionCode": 45,
- "versionName": "1.0.4.3",
+ "versionCode": 46,
+ "versionName": "1.0.4.4",
  "date": "2026-12-20",
  "notes": [
-  "카드형 보고: 줄 간격 넓힘, 항목 이름 폭 맞춤, 공유 이미지 높이 맞춤"
+  "카드형 보고 묶음 제목 설치 → 공사"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.3.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.4.4.apk",
  "history": [
+  {
+   "versionName": "1.0.4.3",
+   "date": "2026-12-20",
+   "notes": [
+    "카드형 보고: 줄 간격 넓힘, 항목 이름 폭 맞춤, 공유 이미지 높이 맞춤"
+   ]
+  },
   {
    "versionName": "1.0.4.2",
    "date": "2026-12-20",
