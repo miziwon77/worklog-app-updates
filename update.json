@@ -1,14 +1,22 @@
 {
- "versionCode": 59,
- "versionName": "1.0.5.7",
+ "versionCode": 60,
+ "versionName": "1.0.5.8",
  "date": "2026-12-23",
  "notes": [
-  "매일 자동 백업: 저장할 곳을 한 번만 정하면 밤마다 자동으로 백업",
-  "와이파이 먼저, 와이파이가 없으면 모바일 데이터로 백업",
-  "며칠째 백업이 안 되면 앱을 열 때 알림"
+  "매출현황 날짜 줄을 오늘 업무·조회와 같은 흰 카드로",
+  "날짜를 누르면 달력에서 고르기 (월간은 달, 년간은 해)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.5.7.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.5.8.apk",
  "history": [
+  {
+   "versionName": "1.0.5.7",
+   "date": "2026-12-23",
+   "notes": [
+    "매일 자동 백업: 저장할 곳을 한 번만 정하면 밤마다 자동으로 백업",
+    "와이파이 먼저, 와이파이가 없으면 모바일 데이터로 백업",
+    "며칠째 백업이 안 되면 앱을 열 때 알림"
+   ]
+  },
   {
    "versionName": "1.0.5.6",
    "date": "2026-12-23",
