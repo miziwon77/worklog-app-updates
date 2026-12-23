@@ -1,14 +1,21 @@
 {
- "versionCode": 63,
- "versionName": "1.0.6.1",
+ "versionCode": 64,
+ "versionName": "1.0.6.2",
  "date": "2026-12-23",
  "notes": [
-  "일일 보고 화면에 '철거보고' 버튼 추가 (서비스번호·지령일시·방문일시·수량·메모)",
-  "'공유' 버튼 이름을 '일일보고'로 바꿈",
-  "철거 상세정보에 공사희망일 표시"
+  "상세정보에서 메모를 쓸 때 메모칸이 자판에 가려지던 문제 고침"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.1.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.2.apk",
  "history": [
+  {
+   "versionName": "1.0.6.1",
+   "date": "2026-12-23",
+   "notes": [
+    "일일 보고 화면에 '철거보고' 버튼 추가 (서비스번호·지령일시·방문일시·수량·메모)",
+    "'공유' 버튼 이름을 '일일보고'로 바꿈",
+    "철거 상세정보에 공사희망일 표시"
+   ]
+  },
   {
    "versionName": "1.0.6.0",
    "date": "2026-12-23",
