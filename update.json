@@ -1,13 +1,22 @@
 {
- "versionCode": 60,
- "versionName": "1.0.5.8",
+ "versionCode": 62,
+ "versionName": "1.0.6.0",
  "date": "2026-12-23",
  "notes": [
-  "매출현황 날짜 줄을 오늘 업무·조회와 같은 흰 카드로",
-  "날짜를 누르면 달력에서 고르기 (월간은 달, 년간은 해)"
+  "철거 건에 카메라(돔·블릿 수량)와 POE(1·4·8·16PORT) 선택 추가",
+  "철거 카메라·POE 창에서 메모 적기 (상세정보 메모와 같은 메모)",
+  "같은 업무를 다시 캡처해도 중복으로 걸러지게 고침"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.5.8.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.0.apk",
  "history": [
+  {
+   "versionName": "1.0.5.8",
+   "date": "2026-12-23",
+   "notes": [
+    "매출현황 날짜 줄을 오늘 업무·조회와 같은 흰 카드로",
+    "날짜를 누르면 달력에서 고르기 (월간은 달, 년간은 해)"
+   ]
+  },
   {
    "versionName": "1.0.5.7",
    "date": "2026-12-23",
