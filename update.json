@@ -1,12 +1,19 @@
 {
- "versionCode": 66,
- "versionName": "1.0.6.4",
+ "versionCode": 67,
+ "versionName": "1.0.6.5",
  "date": "2026-12-23",
  "notes": [
-  "상세정보 항목 이름 '앱연락처'를 'MainID'로 바꿈"
+  "철거건은 금액이 있어도 공사비 '수정' 버튼 표시"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.4.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.5.apk",
  "history": [
+  {
+   "versionName": "1.0.6.4",
+   "date": "2026-12-23",
+   "notes": [
+    "상세정보 항목 이름 '앱연락처'를 'MainID'로 바꿈"
+   ]
+  },
   {
    "versionName": "1.0.6.3",
    "date": "2026-12-23",
