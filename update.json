@@ -1,14 +1,23 @@
 {
- "versionCode": 62,
- "versionName": "1.0.6.0",
+ "versionCode": 63,
+ "versionName": "1.0.6.1",
  "date": "2026-12-23",
  "notes": [
-  "철거 건에 카메라(돔·블릿 수량)와 POE(1·4·8·16PORT) 선택 추가",
-  "철거 카메라·POE 창에서 메모 적기 (상세정보 메모와 같은 메모)",
-  "같은 업무를 다시 캡처해도 중복으로 걸러지게 고침"
+  "일일 보고 화면에 '철거보고' 버튼 추가 (서비스번호·지령일시·방문일시·수량·메모)",
+  "'공유' 버튼 이름을 '일일보고'로 바꿈",
+  "철거 상세정보에 공사희망일 표시"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.0.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.1.apk",
  "history": [
+  {
+   "versionName": "1.0.6.0",
+   "date": "2026-12-23",
+   "notes": [
+    "철거 건에 카메라(돔·블릿 수량)와 POE(1·4·8·16PORT) 선택 추가",
+    "철거 카메라·POE 창에서 메모 적기 (상세정보 메모와 같은 메모)",
+    "같은 업무를 다시 캡처해도 중복으로 걸러지게 고침"
+   ]
+  },
   {
    "versionName": "1.0.5.8",
    "date": "2026-12-23",
