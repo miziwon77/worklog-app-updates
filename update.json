@@ -1,14 +1,21 @@
 {
- "versionCode": 65,
- "versionName": "1.0.6.3",
+ "versionCode": 66,
+ "versionName": "1.0.6.4",
  "date": "2026-12-23",
  "notes": [
-  "상세정보: 같은 유형이면 항상 같은 항목이 나오게 (빠지던 앱연락처 표시)",
-  "주소의 번지와 층이 붙어 나오던 문제 고침 (길안내 주소도)",
-  "철거보고 항목 이름 칸을 일일보고처럼 맞춤"
+  "상세정보 항목 이름 '앱연락처'를 'MainID'로 바꿈"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.3.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.4.apk",
  "history": [
+  {
+   "versionName": "1.0.6.3",
+   "date": "2026-12-23",
+   "notes": [
+    "상세정보: 같은 유형이면 항상 같은 항목이 나오게 (빠지던 앱연락처 표시)",
+    "주소의 번지와 층이 붙어 나오던 문제 고침 (길안내 주소도)",
+    "철거보고 항목 이름 칸을 일일보고처럼 맞춤"
+   ]
+  },
   {
    "versionName": "1.0.6.2",
    "date": "2026-12-23",
