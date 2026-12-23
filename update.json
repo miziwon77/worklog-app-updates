@@ -1,12 +1,21 @@
 {
- "versionCode": 64,
- "versionName": "1.0.6.2",
+ "versionCode": 65,
+ "versionName": "1.0.6.3",
  "date": "2026-12-23",
  "notes": [
-  "상세정보에서 메모를 쓸 때 메모칸이 자판에 가려지던 문제 고침"
+  "상세정보: 같은 유형이면 항상 같은 항목이 나오게 (빠지던 앱연락처 표시)",
+  "주소의 번지와 층이 붙어 나오던 문제 고침 (길안내 주소도)",
+  "철거보고 항목 이름 칸을 일일보고처럼 맞춤"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.2.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.3.apk",
  "history": [
+  {
+   "versionName": "1.0.6.2",
+   "date": "2026-12-23",
+   "notes": [
+    "상세정보에서 메모를 쓸 때 메모칸이 자판에 가려지던 문제 고침"
+   ]
+  },
   {
    "versionName": "1.0.6.1",
    "date": "2026-12-23",
