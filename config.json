@@ -1,5 +1,5 @@
 {
- "configVersion": 15,
+ "configVersion": 16,
  "notice": "",
  "colors": {
   "header": "#000000",
@@ -156,6 +156,14 @@
      "어플"
     ],
     "_설명": "예전에 '사장이지'로 저장된 건도 새 이름으로 보이게"
+   },
+   {
+    "find": " \\(A/S 기본\\)$",
+    "to": "",
+    "keys": [
+     "공사비"
+    ],
+    "_설명": "A/S 기본금액 뒤의 '(A/S 기본)' 글자 빼기"
    }
   ],
   "phoneLookalikes": "OolI|SBZ",
