@@ -1,13 +1,20 @@
 {
- "versionCode": 69,
- "versionName": "1.0.6.7",
- "date": "2026-12-28",
+ "versionCode": 70,
+ "versionName": "1.0.6.8",
+ "date": "2026-12-30",
  "notes": [
-  "매출현황 년간에 월별 매출 막대그래프 추가 (1~12월 한눈에)",
-  "신규·전입·설변 설치 건도 공사비 '수정' 버튼 표시"
+  "매출현황 업체별 표에서 금액 옆 * 표시와 아래 설명 빼기 (금액 계산은 그대로)"
  ],
- "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.7.apk",
+ "apkUrl": "https://raw.githubusercontent.com/miziwon77/worklog-app-updates/main/apk/worklog-1.0.6.8.apk",
  "history": [
+  {
+   "versionName": "1.0.6.7",
+   "date": "2026-12-28",
+   "notes": [
+    "매출현황 년간에 월별 매출 막대그래프 추가 (1~12월 한눈에)",
+    "신규·전입·설변 설치 건도 공사비 '수정' 버튼 표시"
+   ]
+  },
   {
    "versionName": "1.0.6.5",
    "date": "2026-12-23",
